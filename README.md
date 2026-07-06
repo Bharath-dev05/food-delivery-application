@@ -316,8 +316,6 @@ http://localhost:8080/FreshFare
 
 ## 📸 Screenshots
 
-> Replace the placeholders below with actual screenshots once available.
-
 <table>
 <tr>
 <td align="center" width="25%"><img src="docs/screenshots/login.png.jpg" width="100%"/><br><sub>Customer Login</sub></td>
