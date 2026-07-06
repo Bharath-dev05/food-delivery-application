@@ -318,22 +318,22 @@ http://localhost:8080/FreshFare
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="docs/screenshots/login.png.jpg" width="100%"/><br><sub>Customer Login</sub></td>
-<td align="center" width="25%"><img src="docs/screenshots/home.jpg" width="100%"/><br><sub>Home</sub></td>
-<td align="center" width="25%"><img src="docs/screenshots/restaurants.jpg" width="100%"/><br><sub>Restaurants</sub></td>
-<td align="center" width="25%"><img src="docs/screenshots/menu.jpg" width="100%"/><br><sub>Menu</sub></td>
+<td align="center" width="25%"><img src="docs/screenshots/login.png.jpeg" width="100%"/><br><sub>Customer Login</sub></td>
+<td align="center" width="25%"><img src="docs/screenshots/home.png.jpeg" width="100%"/><br><sub>Home</sub></td>
+<td align="center" width="25%"><img src="docs/screenshots/restaurants.jpeg" width="100%"/><br><sub>Restaurants</sub></td>
+<td align="center" width="25%"><img src="docs/screenshots/menu.jpeg" width="100%"/><br><sub>Menu</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/screenshots/cart.png" width="100%"/><br><sub>Cart</sub></td>
-<td align="center"><img src="docs/screenshots/checkout.png" width="100%"/><br><sub>Checkout</sub></td>
-<td align="center"><img src="docs/screenshots/orders.png" width="100%"/><br><sub>Orders</sub></td>
-<td align="center"><img src="docs/screenshots/profile.png" width="100%"/><br><sub>Profile</sub></td>
+<td align="center"><img src="docs/screenshots/cart.jpeg" width="100%"/><br><sub>Cart</sub></td>
+<td align="center"><img src="docs/screenshots/checkout.jpeg" width="100%"/><br><sub>Checkout</sub></td>
+<td align="center"><img src="docs/screenshots/orders.jpeg" width="100%"/><br><sub>Orders</sub></td>
+<td align="center"><img src="docs/screenshots/profile.jpeg" width="100%"/><br><sub>Profile</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/screenshots/admin-dashboard.png" width="100%"/><br><sub>Admin Dashboard</sub></td>
-<td align="center"><img src="docs/screenshots/manage-restaurants.png" width="100%"/><br><sub>Manage Restaurants</sub></td>
-<td align="center"><img src="docs/screenshots/manage-orders.png" width="100%"/><br><sub>Manage Orders</sub></td>
-<td align="center"><img src="docs/screenshots/delivery-dashboard.png" width="100%"/><br><sub>Delivery Dashboard</sub></td>
+<td align="center"><img src="docs/screenshots/admin-dashboard.jpeg" width="100%"/><br><sub>Admin Dashboard</sub></td>
+<td align="center"><img src="docs/screenshots/manage-restaurants.jpeg" width="100%"/><br><sub>Manage Restaurants</sub></td>
+<td align="center"><img src="docs/screenshots/manage-orders.jpeg" width="100%"/><br><sub>Manage Orders</sub></td>
+<td align="center"><img src="docs/screenshots/delivery-dashboard.jpeg" width="100%"/><br><sub>Delivery Dashboard</sub></td>
 </tr>
 </table>
 
