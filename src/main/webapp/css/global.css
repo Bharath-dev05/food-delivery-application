@@ -1,0 +1,35 @@
+:root {
+    --bg: #0f1115;
+    --card: #1a1d24;
+    --card-light: #222733;
+    --primary: #ff6b35;
+    --primary-hover: #ff814f;
+    --text: #ffffff;
+    --text-muted: #a0a7b5;
+    --border: #2f3542;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Consolidated Layout Engine Body */
+body {
+    background: var(--bg);
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Forces body to take full window viewport height */
+}
+
+/* THE ADDITION: This target wrapper expands to absorb 
+   all empty whitespace, pinning the footer down.
+*/
+main.container, .container {
+    flex: 1 0 auto; 
+    width: 100%;
+    box-sizing: border-box;
+}

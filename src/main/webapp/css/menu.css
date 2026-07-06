@@ -1,0 +1,147 @@
+body{
+    background:var(--bg);
+    color:var(--text);
+    padding:100px 30px 40px;
+}
+
+.page-header{
+    margin-bottom:35px;
+}
+
+.page-title{
+    font-size:42px;
+    font-weight:700;
+}
+
+.page-subtitle{
+    color:var(--text-muted);
+    margin-top:10px;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(420px,1fr));
+    gap:25px;
+}
+
+.menu-card{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:20px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.menu-card:hover{
+    transform:translateY(-6px);
+    background:var(--card-light);
+}
+
+.menu-image{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.menu-content{
+    padding:20px;
+}
+
+.menu-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+}
+
+.item-name{
+    font-size:22px;
+    font-weight:700;
+}
+
+.price{
+    font-size:22px;
+    font-weight:700;
+    color:var(--primary);
+}
+
+.category{
+    display:inline-block;
+    margin-top:12px;
+    padding:6px 12px;
+    border-radius:20px;
+    background:#1f2937;
+    color:#cbd5e1;
+    font-size:13px;
+}
+
+.desc{
+    margin-top:15px;
+    color:var(--text-muted);
+    line-height:1.6;
+}
+
+.menu-footer{
+    margin-top:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.availability{
+    font-weight:600;
+}
+
+.available{
+    color:#22c55e;
+}
+
+.unavailable{
+    color:#ef4444;
+}
+
+.add-btn{
+    border:none;
+    background:var(--primary);
+    color:white;
+    padding:12px 20px;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.add-btn:hover{
+    opacity:.9;
+}
+
+.empty-state{
+    text-align:center;
+    padding:80px;
+    background:var(--card);
+    border-radius:20px;
+}
+
+@media(max-width:768px){
+
+    body{
+        padding:90px 15px 20px;
+    }
+
+    .menu-grid{
+        grid-template-columns:1fr;
+    }
+
+    .page-title{
+        font-size:32px;
+    }
+}
+
+.success-alert{
+    background:#14532d;
+    color:#86efac;
+    border:1px solid #22c55e;
+    padding:15px 20px;
+    border-radius:12px;
+    margin:20px 0;
+    font-weight:600;
+}

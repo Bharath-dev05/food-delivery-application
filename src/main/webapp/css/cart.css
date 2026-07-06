@@ -1,0 +1,178 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:#fff;
+    min-height:100vh;
+}
+
+.cart-container{
+    max-width:1000px;
+    margin:100px auto 40px;
+    padding:20px;
+}
+
+.cart-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.cart-header h1{
+    color:#f97316;
+}
+
+.cart-header span{
+    color:#94a3b8;
+}
+
+.cart-card{
+    background:#1e293b;
+    border-radius:15px;
+    padding:20px;
+    margin-bottom:20px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    border:1px solid #334155;
+}
+
+.cart-info h2{
+    color:#fff;
+    margin-bottom:10px;
+}
+
+.cart-info p{
+    color:#94a3b8;
+    margin:5px 0;
+}
+
+.qty-box{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:15px;
+}
+
+.qty-box button{
+    width:35px;
+    height:35px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:18px;
+    background:#f97316;
+    color:white;
+}
+
+.qty-box span{
+    font-size:18px;
+    font-weight:bold;
+}
+
+.remove-btn {
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    background: #ef4444;
+    color: white;
+    cursor: pointer;
+    
+    margin-left: auto; 
+}
+
+.summary-card{
+    background:#1e293b;
+    border-radius:15px;
+    padding:25px;
+    border:1px solid #334155;
+}
+
+.summary-card h2{
+    margin-bottom:20px;
+}
+
+.summary-row,
+.summary-total{
+    display:flex;
+    justify-content:space-between;
+    margin:12px 0;
+}
+
+.summary-total{
+    font-size:22px;
+    font-weight:bold;
+    color:#f97316;
+}
+
+.checkout-btn{
+    width:100%;
+    margin-top:20px;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#f97316;
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.checkout-btn:hover{
+    opacity:.9;
+}
+
+.empty-cart{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.empty-icon{
+    font-size:80px;
+    margin-bottom:20px;
+}
+
+.empty-cart h2{
+    margin-bottom:10px;
+}
+
+.empty-cart p{
+    color:#94a3b8;
+    margin-bottom:20px;
+}
+
+.explore-btn{
+    text-decoration:none;
+    background:#f97316;
+    color:white;
+    padding:12px 20px;
+    border-radius:10px;
+}
+
+.cart-card{
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+.food-image{
+    width:120px;
+    height:120px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.cart-actions{
+
+    display: flex;
+    align-items: center;
+    width: 100%; 
+}

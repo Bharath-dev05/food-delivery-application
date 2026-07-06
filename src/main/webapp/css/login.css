@@ -1,0 +1,150 @@
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:
+    radial-gradient(circle at top left,#ff6b3520,transparent 30%),
+    radial-gradient(circle at bottom right,#ff6b3520,transparent 30%),
+    #0f1115;
+}
+
+.login-container{
+    width:1000px;
+    min-height:600px;
+    display:flex;
+    overflow:hidden;
+    border-radius:24px;
+    background:var(--card);
+    box-shadow:0 20px 60px rgba(0,0,0,.4);
+}
+
+.left-panel{
+    flex:1;
+    padding:60px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    background:
+    linear-gradient(
+        135deg,
+        rgba(255,107,53,.15),
+        rgba(255,107,53,.05)
+    );
+}
+
+.brand{
+    font-size:52px;
+    font-weight:800;
+    color:var(--primary);
+    margin-bottom:20px;
+}
+
+.tagline{
+    font-size:18px;
+    line-height:1.7;
+    color:var(--text-muted);
+}
+
+.features{
+    margin-top:40px;
+}
+
+.features p{
+    margin-bottom:15px;
+    color:#ddd;
+}
+
+.right-panel{
+    width:420px;
+    padding:50px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.form-title{
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.form-subtitle{
+    color:var(--text-muted);
+    margin-bottom:35px;
+}
+
+.form-group{
+    margin-bottom:20px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:8px;
+    color:#ddd;
+}
+
+.form-group input{
+    width:100%;
+    padding:14px;
+    border-radius:10px;
+    border:1px solid var(--border);
+    background:#11151c;
+    color:white;
+}
+
+.form-group input:focus{
+    outline:none;
+    border-color:var(--primary);
+}
+
+.login-btn{
+    width:100%;
+    border:none;
+    padding:15px;
+    border-radius:10px;
+    background:var(--primary);
+    color:white;
+    font-size:16px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-btn:hover{
+    background:var(--primary-hover);
+}
+
+.error{
+    background:#4a1616;
+    color:#ffb3b3;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+.register-link{
+    margin-top:25px;
+    text-align:center;
+}
+
+.register-link a{
+    color:var(--primary);
+    text-decoration:none;
+}
+
+.register-link a:hover{
+    text-decoration:underline;
+}
+
+@media(max-width:900px){
+
+    .login-container{
+        flex-direction:column;
+        width:95%;
+    }
+
+    .right-panel{
+        width:100%;
+    }
+}

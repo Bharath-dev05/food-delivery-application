@@ -1,0 +1,155 @@
+@charset "UTF-8";
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:#f8fafc;
+    min-height:100vh;
+    padding-top:100px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:20px;
+}
+
+.page-title{
+    font-size:36px;
+    font-weight:700;
+    margin-bottom:30px;
+}
+
+.page-subtitle{
+    color:#94a3b8;
+    margin-bottom:35px;
+}
+
+.orders-grid{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.order-card{
+    background:#1e293b;
+    border:1px solid #334155;
+    border-radius:18px;
+    padding:24px;
+    transition:.3s;
+}
+
+.order-card:hover{
+    transform:translateY(-3px);
+    border-color:#f97316;
+}
+
+.order-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+    padding-bottom:15px;
+    border-bottom:1px solid #334155;
+}
+
+.order-id{
+    font-size:22px;
+    font-weight:700;
+}
+
+.status{
+    padding:8px 16px;
+    border-radius:30px;
+    font-size:13px;
+    font-weight:700;
+    text-transform:uppercase;
+}
+
+.pending{
+    background:#78350f;
+    color:#fbbf24;
+}
+
+.delivered{
+    background:#14532d;
+    color:#4ade80;
+}
+
+.order-info{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.info-box{
+    background:#111827;
+    padding:14px;
+    border-radius:12px;
+}
+
+.label{
+    color:#94a3b8;
+    font-size:13px;
+    margin-bottom:5px;
+}
+
+.value{
+    font-weight:600;
+}
+
+.total-section{
+    margin-top:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.total-amount{
+    font-size:28px;
+    font-weight:700;
+    color:#f97316;
+}
+
+.payment{
+    background:#334155;
+    padding:8px 14px;
+    border-radius:8px;
+    font-size:14px;
+}
+
+.empty-state{
+    background:#1e293b;
+    border-radius:20px;
+    padding:60px;
+    text-align:center;
+    border:1px solid #334155;
+}
+
+.empty-state h2{
+    margin-bottom:15px;
+}
+
+.empty-state p{
+    color:#94a3b8;
+    margin-bottom:25px;
+}
+
+.shop-btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#f97316;
+    color:white;
+    padding:12px 24px;
+    border-radius:10px;
+    font-weight:600;
+}
+
+.shop-btn:hover{
+    background:#ea580c;
+}
